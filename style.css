@@ -1,0 +1,318 @@
+body{
+    margin: 0;
+}
+*{
+    box-sizing: border-box;
+}
+.header{
+   background-color: black;
+   display: flex;
+   align-items: center;
+   width: 100%;
+   height: 55px;
+}
+h1, h2,h3,h4,h5,p{
+    margin: 0;
+}
+
+.burger-btn img{
+    width: 30px;
+    display: none;
+}
+.h1{
+    color: aliceblue;
+    margin-left: 111px;
+}
+.a-href{
+    margin-left: 60px;
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+}
+.elipse-one{
+    background-color: red;
+    width: 163px;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-left: 200px;
+}
+.space{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 20px;
+}
+.elipse-2{
+    background-color: red;
+    width: 163px;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-left: 50px;
+} 
+.picture img{
+    width: 100%;
+    background-size: cover;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    margin-top: 50px;
+    background-color: black;
+}
+.flex{
+    display: flex;
+    justify-content: space-around;
+}
+.kotushka-flagman{
+    background-color: #A19A9A;
+    width: 340px;
+    height: 388px;
+    border-radius: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+}
+.kotushka-flagman img{
+   width: 241px; 
+   height: 201px;
+   border-radius: 10%;
+}
+.kotushka-flagman h4, p{
+    margin-top: 10px;
+}
+.text{
+    color: #07177E;
+    margin-top: 40px;
+    font-size: 48px;
+}
+.container{
+    max-width: 1660px;
+    margin: auto;
+}
+.flex-novinki{
+    display: flex;
+    justify-content: center;
+    gap: 166px;
+}
+.card-text{
+    color: aliceblue;
+}
+.kotushka-2{
+   width: 241px; 
+   height: 201px;
+   border-radius: 10%;
+}
+.new{
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-radius: 40%;
+    background-color: #1AAADE;
+    padding: 5px;
+}
+.font{
+    font-size: 25px;
+}
+.color{
+    color: green;
+}
+.color:hover{
+    background-color: greenyellow;
+}
+.container-fish{
+     background-color: rgb(182, 223, 223); 
+     height: 348px;
+}
+.fish-section{
+    margin-top: 116px;
+}
+.trofy{
+    text-align: center;
+    margin-top: 63px;
+}
+
+.container{
+    max-width: 1660px;
+    margin: auto;
+}
+.line-2{
+    width: 100%;
+    height: 2px;
+    background-color: rgb(173, 127, 69);
+}
+.price{
+    margin-top: 100px;
+}
+.price-box{
+    background-color: rgb(219, 34, 34);
+    border-radius: 20%;
+    width: 272px;
+    height: 386px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.price-img{
+    width: 239px;
+    height: 200px;
+}
+.price-img img{
+    width: 100%;
+}
+.rectangle-1{
+    width: 97px;
+    height: 37px;
+    border-radius: 50%;
+    background-color: #1AAADE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.t12{
+    color: rgb(249, 249, 250);
+}
+.skydka{
+    background-color: #D70CFF;
+    width: 89px;
+    height: 41px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flex-skydka{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+}
+.price-flex{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+}
+.first-one{
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.group{
+    margin-left: 70px;
+    
+}
+.img-of-grop{
+    width: 90%;
+}
+
+.kategoris{
+    margin-top: 100px;
+    background-color: #d9e9f7;
+}
+body{
+    background-color: #d9e9f7;;
+}
+.finish-section{
+    background-color: #25B3FF;
+    height: 100%;
+    width: 100%;
+}
+.t11{
+    color: white;
+}
+.divoftext{
+    margin-top: 150px;
+}
+.finish-section{
+    margin-top: 200px;
+}
+@media(max-width: 930px){
+    .flex-novinki{
+        gap: 10px;
+    }
+}
+@media(max-width: 930px){
+    .flex{
+       flex-wrap: wrap; 
+    }
+}
+@media(max-width: 930px){
+    .flex-fish{
+       flex-wrap: wrap; 
+       align-items: center;
+    }
+    .container-fish{
+    height: auto;
+    }
+    .price-flex{
+        flex-wrap: wrap;
+        align-items: center;
+    }
+}
+@media(max-width: 600px){
+    .h1{
+        margin: 0;
+    }
+    .elipse-2{
+        margin: 0;
+    }
+    .elipse-one{
+         margin: 0;
+    }
+}
+@media(max-width: 400px){
+.group{
+    max-width: 100%;
+}
+.nav{
+    display: none;
+}
+.kotushka-flagman{
+    width: 240px;
+    height: 288px;
+}
+}
+@media(max-width: 800px){
+    .text{
+        text-align: center;
+    }
+    .kotushka-flagman{
+        width: 300px;
+        height: 370px;
+    }
+    .nav{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: absolute;
+        right: -200px;
+        height: 300px;
+        background-color: #07177E;
+        top: 10%;
+        transition: 1s;
+        margin-top: 0;
+    }
+    .nav.open{
+        right: 0;
+    }
+    .elipse-one{
+        margin-left: 10px;
+    }
+    .header{
+        justify-content: space-around;
+    }
+    .h1{
+        margin: 0;
+    }
+    .text-align{
+        text-align: center;
+    }
+    .burger-btn img{
+        display: block;
+    }
+}
